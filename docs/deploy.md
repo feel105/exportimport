@@ -144,7 +144,7 @@ EMAIL_SECURE=false
 EMAIL_USER=your-email@gmail.com
 EMAIL_PASS=your-app-password
 EMAIL_FROM=noreply@feelexim.com
-EMAIL_TO=enquiries@feelexim.com
+EMAIL_TO=info@feelexim.com
 
 # Rate Limiting (optional)
 RATE_LIMIT_MAX=10

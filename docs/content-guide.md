@@ -201,7 +201,7 @@ EMAIL_PORT=587
 EMAIL_USER=your@gmail.com
 EMAIL_PASS=your-app-password
 EMAIL_FROM=noreply@feelexim.com
-EMAIL_TO=enquiries@feelexim.com
+EMAIL_TO=info@feelexim.com
 ```
 
 See [deploy.md](./deploy.md) for email provider options.

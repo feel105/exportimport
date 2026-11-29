@@ -190,7 +190,7 @@
       "whole-spices": {
         "label": "Ganze Gewürze",
         "meta": "Maschinell gereinigt • ASTA",
-        "description": "Kreuzkümmel, Koriander, Kurkumafinger, schwarzer Pfeffer, Fenchel und Nelken – maschinell gereinigt, sortenrein sortiert und gemäß ASTA-Toleranzen verpackt.",
+        "description": "Kreuzkümmel, Koriander, Kurkumafinger, schwarzer Pfeffer, Fenchel, Kardamom und rote Chili – maschinell gereinigt, sortenrein sortiert und gemäß ASTA-Toleranzen verpackt.",
         "specs": [
           "Maschinell gereinigt",
           "ASTA Toleranzen"
@@ -324,7 +324,7 @@
     "categories": {
       "whole-spices": {
         "label": "Ganze Gewürze",
-        "desc": "Kreuzkümmel, Koriandersamen, Kurkuma, schwarzer Pfeffer, Fenchel, Nelken und Senfkörner",
+        "desc": "Kreuzkümmel, Koriandersamen, Kurkuma, schwarzer Pfeffer, Fenchel, Kardamom, rote Chili und Senfkörner",
         "badge": "Hohe Nachfrage",
         "specs": "Maschinell gereinigt • ASTA Toleranzen"
       },
@@ -336,7 +336,7 @@
       },
       "seeds": {
         "label": "Samen und Körner",
-        "desc": "Natürliche Sesamsamen, schwarzer Sesam, Leinsamen, Chia, Basilikumsamen, Kalonji und Quinoa",
+        "desc": "Natürliche Sesamsamen, Leinsamen, Chia, Basilikumsamen, Kalonji und Quinoa",
         "badge": "Vertrauenswürdige Hofbeschaffung",
         "specs": "Geprüfte Erzeuger & Verarbeiter • Rückverfolgbar"
       },
@@ -901,7 +901,7 @@
     "items": [
       {
         "question": "Welche Produkte exportiert FEELEXIM?",
-        "answer": "FEELEXIM konzentriert sich auf landwirtschaftliche Produkte indischen Ursprungs, darunter ganze Gewürze (Kreuzkümmel, Koriander, Kurkuma, schwarzer Pfeffer, Fenchel, Bockshornklee, Senf, Nelken), Gewürzpulver (Kurkuma, rote Chili, Koriander, Ingwer, Knoblauch, Zwiebeln), Samen (Sesam, Flachs, Chia, Basilikum, Kalonji, Quinoa) sowie ausgewählte Nüsse und Agrarrohstoffe. Wir sind auch offen für die Beschaffung anderer Produkte indischen Ursprungs, basierend auf den Anforderungen des Käufers."
+        "answer": "FEELEXIM konzentriert sich auf landwirtschaftliche Produkte indischen Ursprungs, darunter ganze Gewürze (Kreuzkümmel, Koriander, Kurkuma, schwarzer Pfeffer, Fenchel, Bockshornklee, Senf, Kardamom, rote Chili), Gewürzpulver (Kurkuma, rote Chili, Koriander, Ingwer, Knoblauch, Zwiebeln), Samen (Sesam, Flachs, Chia, Basilikum, Kalonji, Quinoa) sowie ausgewählte Nüsse und Agrarrohstoffe. Wir sind auch offen für die Beschaffung anderer Produkte indischen Ursprungs, basierend auf den Anforderungen des Käufers."
       },
       {
         "question": "Kann ich Produktmuster anfordern?",
@@ -941,7 +941,25 @@
       "titleLead": "Verbindung indischer landwirtschaftlicher Exzellenz mit",
       "titleHighlight": "Weltmärkte.",
       "description": "FEELEXIM ist ein internationales Handels- und Beschaffungshaus mit Hauptsitz in Indien, das hochwertige Gewürze, Samen, Nüsse und landwirtschaftliche Produkte für internationale Käufer koordiniert.",
-      "purposeTitle": "Unser Zweck und unsere Methodik",
+      "mandateTitle": "Unser Auftrag",
+      "methodologyEyebrow": "ZWECK IN BEWEGUNG",
+      "methodologyTitleLead": "Unser Zweck und unsere",
+      "methodologyTitleHighlight": "Methodik",
+      "methodologyDescription": "Jede Sendung ist das Ergebnis eines wiederholbaren, dokumentierten Verfahrens – abgestimmt auf Ihre Vorgaben und in jedem Schritt geprüft.",
+      "methodologyPoints": [
+        {
+          "title": "Verstehen vor dem Beschaffen",
+          "desc": "Wir beginnen mit den Importvorschriften, der Produktspezifikation und den Zielkosten Ihres Marktes und bestimmen dann die passende Anbauregion und Qualität."
+        },
+        {
+          "title": "In jeder Phase prüfen",
+          "desc": "Unabhängige Laborberichte, Feuchte- und Reinheitskontrollen sowie Vorversandprüfungen begleiten Ihre Charge."
+        },
+        {
+          "title": "Verantwortung bis zur Lieferung",
+          "desc": "Ein zuständiges Team koordiniert Sortierung, Verpackung, Zertifizierung und Hafenübergabe bis zum endgültigen Bestimmungsort."
+        }
+      ],
       "paragraph1": "Indien produziert einige der gefragtesten Agrarrohstoffe der Welt – von scharfem Kreuzkümmel und kräftigem Kurkuma mit hohem Curcumingehalt bis hin zu reinem Sesam und medizinischen Samen. Allerdings können die Orientierung bei regionalen Lieferanten, schwankende Feuchtigkeitsstandards und komplexe Exportpapiere für globale Importeure große Herausforderungen darstellen.",
       "paragraph2": "FEELEXIM wurde gegründet, um diese Reibung zu beseitigen. Wir fungieren als Ihr engagierter indischer Beschaffungsarm – identifizieren authentische Lieferungen, arrangieren unabhängige Labortests, überwachen die Sortierung und kundenspezifische Verpackung und sichern vor dem Containerversand gesetzliche Exportzertifizierungen.",
       "exploreCatalog": "Entdecken Sie den Katalog",
@@ -1003,9 +1021,10 @@
       "eyebrow": "TRADE DESK • DIREKTE ANFRAGE",
       "heading": "Kontaktieren Sie unser Exportteam",
       "description": "Sind Sie bereit, indische Agrarrohstoffe zu beschaffen? Senden Sie uns Ihre erforderlichen Spezifikationen, das geschätzte Volumen und den Zielhafen.",
+      "downloadCatalog": "Produktkatalog herunterladen (PDF)",
       "loadingForm": "Angebotsformular wird geladen...",
       "directInquiries": "Direkte Anfragen",
-      "businessEmail": "Geschäfts-E-Mail",
+      "businessEmails": "Geschäfts-E-Mails",
       "phone": "Telefon / WhatsApp",
       "location": "Standort",
       "locationValue": "Indien (Exportaktivitäten)",
@@ -1316,6 +1335,14 @@
       "name": "Schwarzer Pfeffer",
       "description": "Kräftiger, aromatischer indischer schwarzer Pfeffer mit einheitlicher Größe und Schärfe."
     },
+    "cardamom": {
+      "name": "Grüner Kardamom",
+      "description": "Aromatische grüne Kardamomschoten, sorgfältig sortiert für kräftigen Geschmack und Exportfrische."
+    },
+    "red-chilli": {
+      "name": "Rote Chili",
+      "description": "Sonngetrocknete rote Chilis mit kräftiger Farbe und gleichbleibender Schärfe, gereinigt und für den Export sortiert."
+    },
     "fennel-seeds": {
       "name": "Fenchelsamen",
       "description": "Süße und aromatische Fenchelsamen von indischen Farmen, gereinigt und in Exportqualität."
@@ -1328,11 +1355,7 @@
       "name": "Senfkörner",
       "description": "Kleine, scharfe indische Senfkörner, erhältlich in den Sorten Gelb und Schwarz."
     },
-    "cloves": {
-      "name": "Nelken",
-      "description": "Aromatische, handverlesene Nelken mit hohem Gehalt an ätherischen Ölen, geeignet für den Export."
-    },
-    "moringa-leaf-powder": {
+"moringa-leaf-powder": {
       "name": "Moringa-Blattpulver",
       "description": "Indisches Bio-Moringa-Blattpulver, reich an Antioxidantien und lebenswichtigen Nährstoffen, verarbeitet unter sterilen Dehydrierungsstandards."
     },
@@ -1364,11 +1387,7 @@
       "name": "Sesamsamen",
       "description": "Natürlich geschälte Sesamkörner mit gleichbleibendem Weißgrad, Reinheit und Ölgehalt."
     },
-    "black-sesame-seeds": {
-      "name": "Schwarze Sesamsamen",
-      "description": "Hochwertige schwarze Sesamsamen, bekannt für ihren reichen Geschmack und ihr Nährwertprofil."
-    },
-    "flax-seeds": {
+"flax-seeds": {
       "name": "Leinsamen",
       "description": "Hochwertige Leinsamen (Leinsamen) mit gutem Omega-3-Gehalt und sauberer Sortierung."
     },
@@ -1428,7 +1447,10 @@
     "successDescription": "Vielen Dank, dass Sie sich gemeldet haben. Unser Exportkoordinationsteam prüft Ihre Anforderungen und erstellt innerhalb von 24 Geschäftsstunden ein offizielles Angebot.",
     "submitAnother": "Senden Sie eine weitere Anfrage",
     "errorFallback": "Es ist ein unerwarteter Fehler aufgetreten. Bitte versuchen Sie es erneut.",
-    "requestFailed": "Anfrage konnte nicht gesendet werden. Bitte versuchen Sie es erneut."
+    "requestFailed": "Anfrage konnte nicht gesendet werden. Bitte versuchen Sie es erneut.",
+    "tooManyRequests": "Zu viele Anfragen. Bitte warten Sie eine Minute, bevor Sie erneut senden.",
+    "emailUnavailable": "Der E-Mail-Versand ist noch nicht konfiguriert. Bitte schreiben Sie direkt an info@feelexim.com.",
+    "invalidSubmission": "Bitte prüfen Sie die markierten Felder und versuchen Sie es erneut."
   },
   "validation": {
     "fullNameMin": "Der vollständige Name muss mindestens 2 Zeichen lang sein",

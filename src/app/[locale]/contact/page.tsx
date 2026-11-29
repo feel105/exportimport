@@ -1,13 +1,16 @@
 import type { Metadata } from 'next'
 import { Suspense } from 'react'
-import { Mail, Phone, MapPin, Clock, ShieldCheck } from 'lucide-react'
+import { Download, Mail, Phone, MapPin, Clock, ShieldCheck } from 'lucide-react'
 import { getTranslations } from 'next-intl/server'
 import { siteConfig } from '@/config/site'
 import { EnquiryForm } from '@/components/contact/EnquiryForm'
 import { getLocalizedProducts } from '@/lib/localized-products'
 import { buildPageMetadata } from '@/lib/metadata'
 import { getLocaleFromParams } from '@/i18n/server'
+import { formatEmailLink, formatPhoneLink } from '@/lib/utils'
 import type { LocalizedProduct } from '@/types/product'
+
+const PRODUCT_CATALOG_PDF = '/product/spices/all/old/FeelEXIMcatalogproduct.pdf'
 
 export async function generateMetadata({
   params,
@@ -92,14 +95,17 @@ export default async function ContactPage({
                   <div className="w-10 h-10 rounded-xl bg-white/[0.08] border border-white/10 flex items-center justify-center text-gold flex-shrink-0 mt-0.5 shadow-inner">
                     <Mail size={16} />
                   </div>
-                  <div>
-                    <p className="text-xs text-slate">{t('businessEmail')}</p>
-                    <a
-                      href={`mailto:${siteConfig.email}`}
-                      className="text-white font-semibold hover:text-gold transition-colors text-sm sm:text-base"
-                    >
-                      {siteConfig.email}
-                    </a>
+                  <div className="min-w-0 space-y-1.5">
+                    <p className="text-xs text-slate">{t('businessEmails')}</p>
+                    {siteConfig.emails.map((email) => (
+                      <a
+                        key={email}
+                        href={formatEmailLink(email)}
+                        className="block text-white font-semibold hover:text-gold transition-colors break-all"
+                      >
+                        {email}
+                      </a>
+                    ))}
                   </div>
                 </li>
 
@@ -107,14 +113,17 @@ export default async function ContactPage({
                   <div className="w-10 h-10 rounded-xl bg-white/[0.08] border border-white/10 flex items-center justify-center text-gold flex-shrink-0 mt-0.5 shadow-inner">
                     <Phone size={16} />
                   </div>
-                  <div>
+                  <div className="space-y-1.5">
                     <p className="text-xs text-slate">{t('phone')}</p>
-                    <a
-                      href={`tel:${siteConfig.phone.replace(/\s/g, '')}`}
-                      className="text-white font-semibold hover:text-gold transition-colors text-sm sm:text-base"
-                    >
-                      {siteConfig.phone}
-                    </a>
+                    {siteConfig.phones.map((phone, index) => (
+                      <a
+                        key={`${phone}-${index}`}
+                        href={formatPhoneLink(phone)}
+                        className="block text-white font-semibold hover:text-gold transition-colors"
+                      >
+                        {phone}
+                      </a>
+                    ))}
                   </div>
                 </li>
 
@@ -161,9 +170,19 @@ export default async function ContactPage({
               </div>
             </div>
 
-            <div className="glass-card !rounded-2xl p-6 sm:p-7 border-white/10 text-xs sm:text-sm text-slate space-y-1.5 shadow-xl">
-              <p className="text-white font-bold text-sm">{t('sampleTitle')}</p>
-              <p className="leading-relaxed">{t('sampleDescription')}</p>
+            <div className="glass-card !rounded-2xl p-6 sm:p-7 border-white/10 text-xs sm:text-sm text-slate space-y-4 shadow-xl">
+              <div className="space-y-1.5">
+                <p className="text-white font-bold text-sm">{t('sampleTitle')}</p>
+                <p className="leading-relaxed">{t('sampleDescription')}</p>
+              </div>
+              <a
+                href={PRODUCT_CATALOG_PDF}
+                download="FEELEXIM-Product-Catalog.pdf"
+                className="inline-flex w-full items-center justify-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-gold to-gold-dark text-navy font-bold text-xs sm:text-sm shadow-[0_0_24px_rgba(56,207,255,0.35)] hover:shadow-[0_0_32px_rgba(56,207,255,0.5)] transition-all"
+              >
+                <Download size={15} strokeWidth={2.4} />
+                <span>{t('downloadCatalog')}</span>
+              </a>
             </div>
           </div>
 

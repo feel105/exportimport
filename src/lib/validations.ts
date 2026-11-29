@@ -14,16 +14,16 @@ export type ValidationMessageKey =
 
 export function createEnquirySchema(t: (key: ValidationMessageKey) => string) {
   return z.object({
-    fullName: z.string().min(2, t('fullNameMin')).max(100, t('fullNameMax')),
-    companyName: z.string().min(2, t('companyMin')).max(200, t('companyMax')),
-    email: z.string().email(t('email')),
-    phone: z.string().min(7, t('phoneMin')).max(20, t('phoneMax')),
-    country: z.string().min(2, t('country')),
-    product: z.string().min(1, t('product')),
-    quantity: z.string().max(100).optional(),
-    packaging: z.string().max(200).optional(),
-    destinationPort: z.string().max(100).optional(),
-    requirements: z.string().max(1000, t('requirementsMax')).optional(),
+    fullName: z.string().trim().min(2, t('fullNameMin')).max(100, t('fullNameMax')),
+    companyName: z.string().trim().min(2, t('companyMin')).max(200, t('companyMax')),
+    email: z.string().trim().email(t('email')),
+    phone: z.string().trim().min(7, t('phoneMin')).max(20, t('phoneMax')),
+    country: z.string().trim().min(2, t('country')),
+    product: z.string().trim().min(1, t('product')),
+    quantity: z.string().trim().max(100).optional(),
+    packaging: z.string().trim().max(200).optional(),
+    destinationPort: z.string().trim().max(100).optional(),
+    requirements: z.string().trim().max(1000, t('requirementsMax')).optional(),
   })
 }
 

@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
-import { ArrowRight, CheckCircle2, Globe, ShieldCheck, TrendingUp, Users } from 'lucide-react'
+import { ArrowRight, CheckCircle2, FlaskConical, Globe, PackageCheck, SearchCheck, ShieldCheck, TrendingUp, Users } from 'lucide-react'
 import { getTranslations } from 'next-intl/server'
 import { siteConfig } from '@/config/site'
 import { localeHref } from '@/i18n/href'
@@ -9,6 +9,7 @@ import { buildPageMetadata } from '@/lib/metadata'
 import { getLocaleFromParams } from '@/i18n/server'
 
 const pillarIcons = [ShieldCheck, Globe, Users, TrendingUp]
+const methodologyIcons = [SearchCheck, FlaskConical, PackageCheck]
 
 const processImages = [
   '/home/agri-products.jpg',
@@ -73,6 +74,7 @@ export default async function AboutPage({
   const locale = await getLocaleFromParams(params)
   const t = await getTranslations({ locale, namespace: 'pages.about' })
   const pillars = t.raw('pillars') as { title: string; desc: string }[]
+  const methodologyPoints = t.raw('methodologyPoints') as { title: string; desc: string }[]
   const processSteps = t.raw('processSteps') as { title: string; desc: string }[]
 
   return (
@@ -97,7 +99,7 @@ export default async function AboutPage({
           <div className="lg:col-span-7 glass-card !rounded-2xl p-8 sm:p-10 lg:p-12 space-y-6 flex flex-col justify-between shadow-2xl w-full">
             <div className="space-y-4">
               <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
-                {t('purposeTitle')}
+                {t('mandateTitle')}
               </h2>
               <p className="text-slate text-sm sm:text-base leading-relaxed">{t('paragraph1')}</p>
               <p className="text-slate text-sm sm:text-base leading-relaxed">{t('paragraph2')}</p>
@@ -171,6 +173,45 @@ export default async function AboutPage({
                     </div>
                     <h3 className="text-lg font-bold text-white mb-2">{pillar.title}</h3>
                     <p className="text-slate text-xs sm:text-sm leading-relaxed">{pillar.desc}</p>
+                  </div>
+                </div>
+              )
+            })}
+          </div>
+        </div>
+
+        <div className="space-y-8 lg:space-y-10">
+          <div className="max-w-3xl mx-auto text-center space-y-3">
+            <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/[0.08] border border-hairline text-xs font-semibold text-gold tracking-wide">
+              <span className="mono-tag text-gold">{t('methodologyEyebrow')}</span>
+            </div>
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-white tracking-tight leading-tight">
+              <span className="text-white/70">{t('methodologyTitleLead')}</span>{' '}
+              <span className="text-gold">{t('methodologyTitleHighlight')}</span>
+            </h2>
+            <p className="text-slate text-xs sm:text-sm lg:text-base leading-relaxed">
+              {t('methodologyDescription')}
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6 lg:gap-8 w-full">
+            {methodologyPoints.map((point, index) => {
+              const Icon = methodologyIcons[index]
+              return (
+                <div
+                  key={point.title}
+                  className="glass-card !rounded-2xl p-7 sm:p-8 flex flex-col gap-5 hover:-translate-y-1.5 transition-all duration-300 shadow-xl w-full"
+                >
+                  <div className="flex items-center justify-between">
+                    <div className="w-12 h-12 rounded-xl bg-white/[0.08] border border-hairline flex items-center justify-center text-gold shadow-inner">
+                      <Icon size={22} />
+                    </div>
+                    <span className="mono-tag text-slate-dark text-[11px] font-bold">
+                      {String(index + 1).padStart(2, '0')} / 03
+                    </span>
+                  </div>
+                  <div className="space-y-2">
+                    <h3 className="text-lg font-bold text-white">{point.title}</h3>
+                    <p className="text-slate text-xs sm:text-sm leading-relaxed">{point.desc}</p>
                   </div>
                 </div>
               )

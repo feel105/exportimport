@@ -32,6 +32,13 @@ export function EnquiryForm({ initialProduct = '', products }: EnquiryFormProps)
     },
   })
 
+  const getSubmitError = (status: number) => {
+    if (status === 429) return t('tooManyRequests')
+    if (status === 503) return t('emailUnavailable')
+    if (status === 400 || status === 413 || status === 403) return t('invalidSubmission')
+    return t('requestFailed')
+  }
+
   const onSubmit = async (data: EnquiryFormData) => {
     setStatus('submitting')
     setErrorMessage('')
@@ -44,14 +51,16 @@ export function EnquiryForm({ initialProduct = '', products }: EnquiryFormProps)
       })
 
       if (!res.ok) {
-        throw new Error(t('requestFailed'))
+        setStatus('error')
+        setErrorMessage(getSubmitError(res.status))
+        return
       }
 
       setStatus('success')
       reset()
-    } catch (err: unknown) {
+    } catch {
       setStatus('error')
-      setErrorMessage(err instanceof Error ? err.message : t('errorFallback'))
+      setErrorMessage(t('errorFallback'))
     }
   }
 

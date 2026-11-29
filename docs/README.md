@@ -140,7 +140,7 @@ Required variables:
 | `EMAIL_USER` | SMTP username | `you@gmail.com` |
 | `EMAIL_PASS` | SMTP password | `app-password` |
 | `EMAIL_FROM` | Sender address | `noreply@feelexim.com` |
-| `EMAIL_TO` | Enquiry recipient | `enquiries@feelexim.com` |
+| `EMAIL_TO` | Enquiry recipient | `info@feelexim.com` |
 
 > ⚠️ Never commit `.env.local` to version control.
 

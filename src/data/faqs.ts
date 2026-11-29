@@ -7,7 +7,7 @@ export const faqs: FAQ[] = [
   {
     question: 'What products does FEELEXIM export?',
     answer:
-      'FEELEXIM focuses on Indian-origin agricultural products including whole spices (cumin, coriander, turmeric, black pepper, fennel, fenugreek, mustard, cloves), spice powders (turmeric, red chilli, coriander, ginger, garlic, onion), seeds (sesame, flax, chia, basil, kalonji, quinoa), and selected nuts and agricultural commodities. We are also open to sourcing other Indian-origin products based on buyer requirements.',
+      'FEELEXIM focuses on Indian-origin agricultural products including whole spices (cumin, coriander, turmeric, black pepper, fennel, fenugreek, mustard, cardamom, red chilli), spice powders (turmeric, red chilli, coriander, ginger, garlic, onion), seeds (sesame, flax, chia, basil, kalonji, quinoa), and selected nuts and agricultural commodities. We are also open to sourcing other Indian-origin products based on buyer requirements.',
   },
   {
     question: 'Can I request product samples?',

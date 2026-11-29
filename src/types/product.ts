@@ -4,7 +4,7 @@ export interface Product {
   id: string
   slug: string
   category: ProductCategory
-  image: string
+  images: string[]
   available: boolean
   tags?: string[]
 }

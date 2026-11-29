@@ -1,12 +1,12 @@
 'use client'
 
 import Link from 'next/link'
-import Image from 'next/image'
 import { ArrowRight, Mail } from 'lucide-react'
 import { useLocale, useTranslations } from 'next-intl'
 import { localeHref } from '@/i18n/href'
 import type { Locale } from '@/i18n/config'
 import type { LocalizedProduct } from '@/types/product'
+import { ProductImageSlider } from './ProductImageSlider'
 
 interface ProductCardProps {
   product: LocalizedProduct
@@ -24,7 +24,6 @@ export function ProductCard({ product }: ProductCardProps) {
   }
 
   const emoji = categoryEmojis[product.category] || '📦'
-  const hasCustomImage = product.image && product.image.startsWith('/product/')
   const productHref = localeHref(locale, `/products/${product.slug}`)
   const enquiryHref = localeHref(
     locale,
@@ -34,14 +33,9 @@ export function ProductCard({ product }: ProductCardProps) {
   return (
     <div className="glass-card !rounded-2xl group p-5 sm:p-6 lg:p-6.5 flex flex-col justify-between hover:-translate-y-1.5 transition-all duration-300 relative overflow-hidden h-full shadow-xl">
       <div>
-        <div className="relative aspect-square w-full rounded-2xl bg-gradient-to-br from-white/[0.08] to-white/[0.02] border border-white/10 flex items-center justify-center overflow-hidden mb-5 shadow-inner">
-          {hasCustomImage ? (
-            <Image
-              src={product.image}
-              alt={product.name}
-              fill
-              className="object-cover group-hover:scale-105 transition-transform duration-500"
-            />
+        <div className="keep-dark relative aspect-square w-full rounded-2xl bg-gradient-to-br from-white/[0.08] to-white/[0.02] border border-white/10 flex items-center justify-center overflow-hidden mb-5 shadow-inner">
+          {product.images.length > 0 ? (
+            <ProductImageSlider images={product.images} alt={product.name} />
           ) : (
             <span className="text-6xl sm:text-7xl group-hover:scale-110 transition-transform duration-300 select-none">
               {emoji}

@@ -190,7 +190,7 @@
       "whole-spices": {
         "label": "Especias enteras",
         "meta": "Limpiado a máquina • ASTA",
-        "description": "Comino, cilantro, dedo de cúrcuma, pimienta negra, hinojo y clavo: limpiados a máquina, clasificados por clasificación sortex y envasados ​​con tolerancias ASTA.",
+        "description": "Comino, cilantro, dedo de cúrcuma, pimienta negra, hinojo, cardamomo y chile rojo: limpiados a máquina, clasificados por clasificación sortex y envasados ​​con tolerancias ASTA.",
         "specs": [
           "Limpiado a máquina",
           "ASTA Tolerancias"
@@ -324,7 +324,7 @@
     "categories": {
       "whole-spices": {
         "label": "Especias enteras",
-        "desc": "Semillas de comino, semillas de cilantro, cúrcuma, pimienta negra, hinojo, clavo y semillas de mostaza",
+        "desc": "Semillas de comino, semillas de cilantro, cúrcuma, pimienta negra, hinojo, cardamomo, chile rojo y semillas de mostaza",
         "badge": "Alta demanda",
         "specs": "Limpiado a máquina • ASTA Tolerancias"
       },
@@ -336,7 +336,7 @@
       },
       "seeds": {
         "label": "Semillas y granos",
-        "desc": "Semillas de sésamo naturales, sésamo negro, semillas de lino, chía, semillas de albahaca, kalonji y quinoa",
+        "desc": "Semillas de sésamo naturales, semillas de lino, chía, semillas de albahaca, kalonji y quinoa",
         "badge": "Abastecimiento agrícola confiable",
         "specs": "Productores y procesadores verificados • Trazable"
       },
@@ -1018,7 +1018,7 @@
     "items": [
       {
         "question": "¿Qué productos exporta FEELEXIM?",
-        "answer": "FEELEXIM se centra en productos agrícolas de origen indio, incluidas especias enteras (comino, cilantro, cúrcuma, pimienta negra, hinojo, fenogreco, mostaza, clavo), especias en polvo (cúrcuma, chile rojo, cilantro, jengibre, ajo, cebolla), semillas (sésamo, lino, chía, albahaca, kalonji, quinua) y nueces y productos agrícolas seleccionados. También estamos abiertos a adquirir otros productos de origen indio según los requisitos del comprador."
+        "answer": "FEELEXIM se centra en productos agrícolas de origen indio, incluidas especias enteras (comino, cilantro, cúrcuma, pimienta negra, hinojo, fenogreco, mostaza, cardamomo, chile rojo), especias en polvo (cúrcuma, chile rojo, cilantro, jengibre, ajo, cebolla), semillas (sésamo, lino, chía, albahaca, kalonji, quinua) y nueces y productos agrícolas seleccionados. También estamos abiertos a adquirir otros productos de origen indio según los requisitos del comprador."
       },
       {
         "question": "¿Puedo solicitar muestras de productos?",
@@ -1058,7 +1058,25 @@
       "titleLead": "Uniendo la excelencia agrícola india con",
       "titleHighlight": "Mercados mundiales.",
       "description": "FEELEXIM opera como una empresa de abastecimiento y comercio internacional con sede en la India, coordinando especias, semillas, nueces y productos agrícolas de alta calidad para compradores internacionales.",
-      "purposeTitle": "Nuestro propósito y metodología",
+      "mandateTitle": "Nuestro mandato",
+      "methodologyEyebrow": "EL PROPÓSITO EN ACCIÓN",
+      "methodologyTitleLead": "Nuestro propósito y",
+      "methodologyTitleHighlight": "metodología",
+      "methodologyDescription": "Cada envío es el resultado de un método repetible y documentado, diseñado según sus especificaciones y verificado en cada etapa.",
+      "methodologyPoints": [
+        {
+          "title": "Entender antes de abastecer",
+          "desc": "Comenzamos con las normas de importación, la ficha del producto y el costo objetivo de su mercado, y luego identificamos la región y el grado adecuados."
+        },
+        {
+          "title": "Verificar en cada etapa",
+          "desc": "Los informes de laboratorio independientes, los controles de humedad y pureza y las inspecciones previas al envío acompañan a su lote."
+        },
+        {
+          "title": "Responsables hasta la entrega",
+          "desc": "Un único equipo responsable coordina la clasificación, el embalaje, la certificación y la entrega en puerto hasta el destino final."
+        }
+      ],
       "paragraph1": "India produce algunos de los productos agrícolas más buscados del mundo, desde comino picante y cúrcuma vibrante con alto contenido de curcumina hasta sésamo puro y semillas medicinales. Sin embargo, la navegación entre proveedores regionales, los estándares de humedad fluctuantes y los complejos trámites de exportación pueden plantear grandes desafíos para los importadores globales.",
       "paragraph2": "FEELEXIM se fundó para eliminar esta fricción. Servimos como su brazo dedicado de abastecimiento en la India: identificamos suministros auténticos, organizamos pruebas de laboratorio independientes, supervisamos la clasificación y el embalaje personalizado y aseguramos las certificaciones de exportación legales antes del envío del contenedor.",
       "exploreCatalog": "Explorar catálogo",
@@ -1120,9 +1138,10 @@
       "eyebrow": "MESA COMERCIAL • CONSULTA DIRECTA",
       "heading": "Conéctese con nuestro equipo de exportación",
       "description": "¿Listo para abastecerse de productos agrícolas indios? Envíenos sus especificaciones requeridas, volumen estimado y puerto de destino.",
+      "downloadCatalog": "Descargar catálogo de productos (PDF)",
       "loadingForm": "Cargando formulario de cotización...",
       "directInquiries": "Consultas directas",
-      "businessEmail": "Correo electrónico empresarial",
+      "businessEmails": "Correos electrónicos empresariales",
       "phone": "Teléfono / WhatsApp",
       "location": "Ubicación",
       "locationValue": "India (operaciones de exportación)",
@@ -1433,6 +1452,14 @@
       "name": "Pimienta negra",
       "description": "Pimienta negra india aromática y atrevida obtenida para un tamaño uniforme y picante."
     },
+    "cardamom": {
+      "name": "Cardamomo verde",
+      "description": "Vainas de cardamomo verde aromáticas, seleccionadas para un sabor intenso y frescura de exportación."
+    },
+    "red-chilli": {
+      "name": "Chile rojo",
+      "description": "Chiles rojos secados al sol, con color intenso y picor constante, limpios y clasificados para exportación."
+    },
     "fennel-seeds": {
       "name": "Semillas de hinojo",
       "description": "Semillas de hinojo dulces y aromáticas de granjas indias, limpias y aptas para exportación."
@@ -1445,11 +1472,7 @@
       "name": "Semillas de mostaza",
       "description": "Semillas de mostaza india pequeñas y picantes, disponibles en variedades amarillas y negras."
     },
-    "cloves": {
-      "name": "clavo",
-      "description": "Clavo aromático, recolectado a mano y con alto contenido de aceite esencial, apto para exportación."
-    },
-    "moringa-leaf-powder": {
+"moringa-leaf-powder": {
       "name": "Polvo de hoja de moringa",
       "description": "Polvo de hoja de moringa india orgánica, rico en antioxidantes y nutrientes vitales, procesado bajo estándares de deshidratación estéril."
     },
@@ -1481,11 +1504,7 @@
       "name": "Semillas de sésamo",
       "description": "Semillas de sésamo descascaradas naturales con blancura, pureza y contenido de aceite constantes."
     },
-    "black-sesame-seeds": {
-      "name": "Semillas de sésamo negro",
-      "description": "Semillas de sésamo negro de primera calidad, conocidas por su rico sabor y perfil nutricional."
-    },
-    "flax-seeds": {
+"flax-seeds": {
       "name": "Semillas de lino",
       "description": "Semillas de lino (linaza) de alta calidad con buen contenido de omega-3 y clasificación limpia."
     },
@@ -1545,7 +1564,10 @@
     "successDescription": "Gracias por comunicarte. Nuestro equipo de coordinación de exportaciones revisará sus requisitos y le proporcionará una cotización oficial dentro de las 24 horas hábiles.",
     "submitAnother": "Enviar otra solicitud",
     "errorFallback": "Se produjo un error inesperado. Por favor inténtalo de nuevo.",
-    "requestFailed": "No se pudo enviar la consulta. Por favor inténtalo de nuevo."
+    "requestFailed": "No se pudo enviar la consulta. Por favor inténtalo de nuevo.",
+    "tooManyRequests": "Demasiadas solicitudes. Espere un minuto antes de enviar otra.",
+    "emailUnavailable": "El envío de correo aún no está configurado. Escríbanos directamente a info@feelexim.com.",
+    "invalidSubmission": "Revise los campos marcados e inténtelo de nuevo."
   },
   "validation": {
     "fullNameMin": "El nombre completo debe tener al menos 2 caracteres.",

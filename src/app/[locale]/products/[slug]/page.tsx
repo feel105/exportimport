@@ -1,6 +1,5 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import Image from 'next/image'
 import { notFound } from 'next/navigation'
 import { ArrowLeft, Mail, ShieldCheck, CheckCircle2 } from 'lucide-react'
 import { getTranslations } from 'next-intl/server'
@@ -9,6 +8,7 @@ import { getLocalizedProducts } from '@/lib/localized-products'
 import { buildPageMetadata } from '@/lib/metadata'
 import { localeHref } from '@/i18n/href'
 import { getLocaleFromParams } from '@/i18n/server'
+import { ProductImageSlider } from '@/components/products/ProductImageSlider'
 
 interface ProductDetailPageProps {
   params: Promise<{ locale: string; slug: string }>
@@ -75,13 +75,13 @@ export default async function ProductDetailPage({ params }: ProductDetailPagePro
 
         <div className="grid lg:grid-cols-12 gap-8 lg:gap-10 xl:gap-12 items-start w-full">
           <div className="lg:col-span-5 glass-card !rounded-2xl p-7 sm:p-9 text-center space-y-6 shadow-2xl w-full">
-            <div className="aspect-square w-full rounded-2xl bg-gradient-to-br from-white/[0.08] to-white/[0.02] border border-white/10 flex items-center justify-center relative overflow-hidden shadow-inner">
-              {product.image && product.image.startsWith('/product/') ? (
-                <Image
-                  src={product.image}
+            <div className="keep-dark aspect-square w-full rounded-2xl bg-gradient-to-br from-white/[0.08] to-white/[0.02] border border-white/10 flex items-center justify-center relative overflow-hidden shadow-inner">
+              {product.images.length > 0 ? (
+                <ProductImageSlider
+                  images={product.images}
                   alt={product.name}
-                  fill
-                  className="object-cover"
+                  eagerFirst
+                  sizes="(max-width: 1024px) 90vw, (max-width: 1280px) 42vw, 38vw"
                 />
               ) : (
                 <span className="text-9xl select-none">{emoji}</span>

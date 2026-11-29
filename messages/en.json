@@ -190,7 +190,7 @@
       "whole-spices": {
         "label": "Whole Spices",
         "meta": "Machine Cleaned • ASTA",
-        "description": "Cumin, coriander, turmeric finger, black pepper, fennel and cloves — machine cleaned, sortex graded and packed to ASTA tolerances.",
+        "description": "Cumin, coriander, turmeric finger, black pepper, fennel, cardamom and red chilli — machine cleaned, sortex graded and packed to ASTA tolerances.",
         "specs": [
           "Machine Cleaned",
           "ASTA Tolerances"
@@ -324,7 +324,7 @@
     "categories": {
       "whole-spices": {
         "label": "Whole Spices",
-        "desc": "Cumin Seeds, Coriander Seeds, Turmeric Finger, Black Pepper, Fennel, Cloves & Mustard Seeds",
+        "desc": "Cumin Seeds, Coriander Seeds, Turmeric Finger, Black Pepper, Fennel, Cardamom, Red Chilli & Mustard Seeds",
         "badge": "High Demand",
         "specs": "Machine Cleaned • ASTA Tolerances"
       },
@@ -336,7 +336,7 @@
       },
       "seeds": {
         "label": "Seeds & Grains",
-        "desc": "Natural Sesame Seeds, Black Sesame, Flax Seeds, Chia, Basil Seeds, Kalonji & Quinoa",
+        "desc": "Natural Sesame Seeds, Flax Seeds, Chia, Basil Seeds, Kalonji & Quinoa",
         "badge": "Trusted Farm Sourcing",
         "specs": "Vetted Growers & Processors • Traceable"
       },
@@ -1018,7 +1018,7 @@
     "items": [
       {
         "question": "What products does FEELEXIM export?",
-        "answer": "FEELEXIM focuses on Indian-origin agricultural products including whole spices (cumin, coriander, turmeric, black pepper, fennel, fenugreek, mustard, cloves), spice powders (turmeric, red chilli, coriander, ginger, garlic, onion), seeds (sesame, flax, chia, basil, kalonji, quinoa), and selected nuts and agricultural commodities. We are also open to sourcing other Indian-origin products based on buyer requirements."
+        "answer": "FEELEXIM focuses on Indian-origin agricultural products including whole spices (cumin, coriander, turmeric, black pepper, fennel, fenugreek, mustard, cardamom, red chilli), spice powders (turmeric, red chilli, coriander, ginger, garlic, onion), seeds (sesame, flax, chia, basil, kalonji, quinoa), and selected nuts and agricultural commodities. We are also open to sourcing other Indian-origin products based on buyer requirements."
       },
       {
         "question": "Can I request product samples?",
@@ -1058,7 +1058,25 @@
       "titleLead": "Bridging Indian Agricultural Excellence with",
       "titleHighlight": "World Markets.",
       "description": "FEELEXIM operates as an international trade and sourcing house headquartered in India, coordinating high-grade spices, seeds, nuts, and agricultural products for international buyers.",
-      "purposeTitle": "Our Purpose & Methodology",
+      "mandateTitle": "Our Mandate",
+      "methodologyEyebrow": "PURPOSE IN MOTION",
+      "methodologyTitleLead": "Our Purpose &",
+      "methodologyTitleHighlight": "Methodology",
+      "methodologyDescription": "Every shipment is the result of a repeatable, documented method — built around your specification and verified at every handover.",
+      "methodologyPoints": [
+        {
+          "title": "Understand Before We Source",
+          "desc": "We begin with your market's import norms, product specification, and target landing cost — then map the right growing region and grade."
+        },
+        {
+          "title": "Verify at Every Stage",
+          "desc": "Independent lab reports, moisture and purity checks, and pre-shipment inspections travel with your lot, not behind it."
+        },
+        {
+          "title": "Own It Until Delivery",
+          "desc": "One accountable desk coordinates grading, packaging, certification, and port handover through to the final destination."
+        }
+      ],
       "paragraph1": "India produces some of the world’s most sought-after agricultural commodities — from pungent cumin and vibrant high-curcumin turmeric to pure sesame and medicinal seeds. However, navigating regional suppliers, fluctuating moisture standards, and complex export paperwork can pose major challenges for global importers.",
       "paragraph2": "FEELEXIM was founded to eliminate this friction. We serve as your dedicated Indian sourcing arm — identifying authentic supplies, arranging independent laboratory tests, supervising sorting and custom packaging, and securing statutory export certifications before container dispatch.",
       "exploreCatalog": "Explore Catalog",
@@ -1120,9 +1138,10 @@
       "eyebrow": "COMMERCIAL TRADE DESK • DIRECT INQUIRY",
       "heading": "Connect With Our Export Desk",
       "description": "Ready to source Indian agricultural commodities? Send us your required specifications, estimated volume, and destination port.",
+      "downloadCatalog": "Download Product Catalog (PDF)",
       "loadingForm": "Loading quotation form...",
       "directInquiries": "Direct Inquiries",
-      "businessEmail": "Business Email",
+      "businessEmails": "Business Emails",
       "phone": "Phone / WhatsApp",
       "location": "Location",
       "locationValue": "India (Export Operations)",
@@ -1433,6 +1452,14 @@
       "name": "Black Pepper",
       "description": "Bold, aromatic Indian black pepper sourced for uniform size and pungency."
     },
+    "cardamom": {
+      "name": "Green Cardamom",
+      "description": "Aromatic green cardamom pods, carefully sorted for bold flavour and export-grade freshness."
+    },
+    "red-chilli": {
+      "name": "Red Chilli",
+      "description": "Sun-dried red chillies with rich colour and consistent heat, cleaned and sorted for export."
+    },
     "fennel-seeds": {
       "name": "Fennel Seeds",
       "description": "Sweet and aromatic fennel seeds from Indian farms, cleaned and export-grade."
@@ -1445,11 +1472,7 @@
       "name": "Mustard Seeds",
       "description": "Small, pungent Indian mustard seeds, available in yellow and black varieties."
     },
-    "cloves": {
-      "name": "Cloves",
-      "description": "Aromatic, hand-picked cloves with high essential oil content, suitable for export."
-    },
-    "moringa-leaf-powder": {
+"moringa-leaf-powder": {
       "name": "Moringa Leaf Powder",
       "description": "Organic Indian moringa leaf powder, rich in antioxidants and vital nutrients, processed under sterile dehydration standards."
     },
@@ -1481,11 +1504,7 @@
       "name": "Sesame Seeds",
       "description": "Natural hulled sesame seeds with consistent whiteness, purity, and oil content."
     },
-    "black-sesame-seeds": {
-      "name": "Black Sesame Seeds",
-      "description": "Premium black sesame seeds, known for rich flavour and nutritional profile."
-    },
-    "flax-seeds": {
+"flax-seeds": {
       "name": "Flax Seeds",
       "description": "High-quality flaxseeds (linseed) with good omega-3 content and clean sorting."
     },
@@ -1545,7 +1564,10 @@
     "successDescription": "Thank you for reaching out. Our export coordination team will review your requirements and provide an official quotation within 24 business hours.",
     "submitAnother": "Submit Another Request",
     "errorFallback": "An unexpected error occurred. Please try again.",
-    "requestFailed": "Failed to submit enquiry. Please try again."
+    "requestFailed": "Failed to submit enquiry. Please try again.",
+    "tooManyRequests": "Too many requests. Please wait a minute before submitting again.",
+    "emailUnavailable": "Email delivery is not configured yet. Please email info@feelexim.com directly.",
+    "invalidSubmission": "Please check the highlighted fields and try again."
   },
   "validation": {
     "fullNameMin": "Full name must be at least 2 characters",
